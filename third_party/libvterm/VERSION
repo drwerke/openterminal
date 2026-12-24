@@ -1,0 +1,10 @@
+libvterm 0.3.3 (MIT, Paul Evans)
+Source: https://launchpad.net/libvterm/trunk/v0.3/+download/libvterm-0.3.3.tar.gz
+SHA-256: 09156f43dd2128bd347cbeebe50d9a571d32c64e0cf18d211197946aff7226e0
+Copied: src/, include/, LICENSE. Local changes (marked "OpenTerminal" in the code):
+- parser.c: CSI and OSC numbers are capped (signed integer overflow).
+- parser.c: a string split just after ESC got a length of -1 (read past the buffer).
+- state.c: REP without a previous character looped forever.
+- screen.c: a wide character in the last column wrote through a null pointer.
+- state.c: signed shift in the DECRQSS query.
+- state.c: after a resize the scroll region could be inverted (negative memmove) and a restored cursor outside the screen.

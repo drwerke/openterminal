@@ -1,0 +1,14 @@
+Package: io.github.drwerke.openterminal
+Name: OpenTerminal
+Version: @VERSION@
+Architecture: iphoneos-arm
+Depends: firmware (>= 6.0), firmware (<< 11.0), ncurses, bash
+Section: Terminal_Support
+Priority: optional
+Installed-Size: @SIZE@
+Maintainer: drwerke <370680006+drwerke@users.noreply.github.com>
+Author: drwerke
+Homepage: https://github.com/drwerke/openterminal
+Description: terminal emulator for jailbroken iOS 6
+ Tabs, extra key bar, scrollback, copy and paste, color themes. Runs your shell
+ as the mobile user. No network access of its own, no logging.

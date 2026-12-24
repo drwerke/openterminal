@@ -1,0 +1,12 @@
+#!/bin/sh
+# dopo la rimozione: toglie l'icona (le preferenze restano)
+if [ "$1" = remove ] || [ "$1" = purge ]; then
+    if command -v uicache >/dev/null 2>&1; then
+        if [ "$(id -u)" = 0 ]; then
+            su mobile -c uicache >/dev/null 2>&1 || true
+        else
+            uicache >/dev/null 2>&1 || true
+        fi
+    fi
+fi
+exit 0

@@ -8,7 +8,7 @@
 TC ?= ../toolchain
 B := $(TC)/linux/iphone/bin/
 SDK ?= $(TC)/iPhoneOS9.3.sdk
-VERSION := 0.1.0
+VERSION := 0.1.1
 NAME := OpenTerminal
 BUNDLE := io.github.drwerke.openterminal
 FLAGS := -target armv7-apple-ios6.0 -arch armv7 -isysroot $(SDK) -miphoneos-version-min=6.0

@@ -1,7 +1,7 @@
 # OpenTerminal
 
 A terminal emulator for jailbroken iPhone and iPad with **iOS 6** (armv7). Package `io.github.drwerke.openterminal`,
-installed in `/Applications/OpenTerminal.app`. Version 0.1.0.
+installed in `/Applications/OpenTerminal.app`. Version 0.1.1.
 
 ## Status
 
@@ -43,7 +43,7 @@ setuid, no root helper. The executable is signed ad hoc without entitlements, li
 Needs a toolchain folder with `linux/iphone` (clang 11.1, ld, ldid) and `iPhoneOS9.3.sdk` (`TC=`, default
 `../toolchain`), `dpkg-deb`, Python 3.
 
-    make            # debs/io.github.drwerke.openterminal_0.1.0_iphoneos-arm.deb
+    make            # debs/io.github.drwerke.openterminal_0.1.1_iphoneos-arm.deb
     make -j4 test   # tests on this computer (gcc with ASan/UBSan)
     make check      # translations, architecture, minimum iOS, symbols, signature, paths, deb
     make device     # build/ot-selftest, engine and pty tests to run on the phone
@@ -54,9 +54,9 @@ Icons: `tools/make_icon.py res/img` (Pillow). Font subset: `tools/subset_font.py
 
 In Cydia, add the source `https://drwerke.github.io/cydia/` and install OpenTerminal. Or by hand:
 
-    scp debs/io.github.drwerke.openterminal_0.1.0_iphoneos-arm.deb build/ot-selftest root@PHONE:/tmp/
+    scp debs/io.github.drwerke.openterminal_0.1.1_iphoneos-arm.deb build/ot-selftest root@PHONE:/tmp/
     ssh root@PHONE
-    dpkg -i /tmp/io.github.drwerke.openterminal_0.1.0_iphoneos-arm.deb
+    dpkg -i /tmp/io.github.drwerke.openterminal_0.1.1_iphoneos-arm.deb
     su mobile -c /tmp/ot-selftest
     su mobile -c '/Applications/OpenTerminal.app/OpenTerminal --diagnose'   # no screen needed
     dpkg -r io.github.drwerke.openterminal

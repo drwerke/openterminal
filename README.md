@@ -8,8 +8,9 @@ installed in `/Applications/OpenTerminal.app`. Version 0.1.2.
 **Early version: the interface has not been tried by hand yet.** On an iPhone 3GS with iOS 6.1.6 the engine and shell
 tests pass (`build/ot-selftest`), and so does the diagnostic mode of the installed app: the shell answers in about
 0.1-0.2 s, a full screen is drawn in 7 ms, about 0.5 MB of text per second. Ctrl-C during endless output takes effect
-within 10 ms. Keyboard, touches, tabs, rotation and the look of the app are only compiled. Other devices and
-versions of iOS were not tried. Provided as-is, without warranty of any kind.
+within 10 ms. On an iPad 4 with iOS 6.1.3 the package installs and the diagnostic mode passes too (shell answer in
+31 ms, full screen in 2 ms). Keyboard, touches, tabs, rotation and the look of the app are only compiled. Other devices
+and versions of iOS were not tried. Provided as-is, without warranty of any kind.
 
 ## Features
 

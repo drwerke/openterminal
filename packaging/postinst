@@ -1,7 +1,7 @@
 #!/bin/sh
-# aggiorna la schermata Home, come utente mobile; un errore non blocca l'installazione
+# refresh the Home screen as the mobile user; a failure does not block the install
 if command -v uicache >/dev/null 2>&1; then
-    if [ "$(id -u)" = 0 ]; then
+    if [ -w /var/root ]; then
         su mobile -c uicache >/dev/null 2>&1 || true
     else
         uicache >/dev/null 2>&1 || true

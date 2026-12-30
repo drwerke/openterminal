@@ -8,7 +8,7 @@
 TC ?= ../toolchain
 B := $(TC)/linux/iphone/bin/
 SDK ?= $(TC)/iPhoneOS9.3.sdk
-VERSION := 0.1.1
+VERSION := 0.1.2
 NAME := OpenTerminal
 BUNDLE := io.github.drwerke.openterminal
 FLAGS := -target armv7-apple-ios6.0 -arch armv7 -isysroot $(SDK) -miphoneos-version-min=6.0
@@ -43,7 +43,7 @@ $(BUILD)/$(NAME): $(COREOBJ) $(APPOBJ)
 	$(B)clang $(LDFLAGS) -o $@ $^ $(FRAMEWORKS) 2>$@.log; \
 	  rc=$$?; grep -vE 'built for iOS Simulator|iOS 6.0.0 is deprecated' $@.log >&2; exit $$rc
 
-$(APPDIR)/$(NAME): $(BUILD)/$(NAME) app/Info.plist $(wildcard res/*/*) LICENSE
+$(APPDIR)/$(NAME): $(BUILD)/$(NAME) app/Info.plist $(wildcard res/*/*) LICENSE Makefile
 	rm -rf $(APPDIR)
 	mkdir -p $(APPDIR)
 	sed 's/@VERSION@/$(VERSION)/g' app/Info.plist > $(APPDIR)/Info.plist
